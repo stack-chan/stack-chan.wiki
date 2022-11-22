@@ -19,6 +19,7 @@ A curated list of various Stack-chan projects. Suggestions are welcome :ok_woman
 - [stack\-chanを作ろう by 笹未 鈴木](https://prezi.com/p/91hyl09oz4z4/stack-chan/)
 - [2022\.09\.23 メタルｽﾀｯｸﾁｬﾝを作ってみた \- Speaker Deck](https://speakerdeck.com/mongonta0716/2022-dot-09-dot-23-metarusutatukutiyanwozuo-tutemita)
 - [ｽﾀｯｸﾁｬﾝとコミュニティ](https://docs.google.com/presentation/d/1zvlbGde4Umb9a-U-7SJaPKE6BNS2tuJmbGchRSh2dXQ/edit?usp=sharing)
+- [Stack\-chanで始めるROS音声対話ロボット \- Speaker Deck](https://speakerdeck.com/yoshipon/stack-chan-chat-system)
 
 ## blogs
 
