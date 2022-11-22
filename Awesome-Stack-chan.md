@@ -11,18 +11,22 @@ A curated list of various Stack-chan projects. Suggestions are welcome :ok_woman
 ## events
 
 - [ｽﾀｯｸﾁｬﾝ誕生日会 \- connpass](https://stack-chan.connpass.com/event/253274/)
-  - [video archive](https://www.youtube.com/watch?v=05N6_kxEsaI)
+  - [livestream archive](https://www.youtube.com/watch?v=05N6_kxEsaI)
 - [ｽﾀｯｸﾁｬﾝコミュニティ \| Maker Faire Tokyo 2022 \| Make: Japan](https://makezine.jp/event/makers-mft2022/m0147/)
 
-## talks
+## talks/videos
 
-- [stack\-chanを作ろう by 笹未 鈴木](https://prezi.com/p/91hyl09oz4z4/stack-chan/)
 - [2022\.09\.23 メタルｽﾀｯｸﾁｬﾝを作ってみた \- Speaker Deck](https://speakerdeck.com/mongonta0716/2022-dot-09-dot-23-metarusutatukutiyanwozuo-tutemita)
+- [フルダンボール\#ｽﾀｯｸﾁｬﾝ作ってみた \- Speaker Deck](https://speakerdeck.com/syumme01/hurudanboru-number-sutatukutiyanzuo-tutemita)
 - [ｽﾀｯｸﾁｬﾝとコミュニティ](https://docs.google.com/presentation/d/1zvlbGde4Umb9a-U-7SJaPKE6BNS2tuJmbGchRSh2dXQ/edit?usp=sharing)
 - [Stack\-chanで始めるROS音声対話ロボット \- Speaker Deck](https://speakerdeck.com/yoshipon/stack-chan-chat-system)
+- [stack\-chanを作ろう by 笹未 鈴木](https://prezi.com/p/91hyl09oz4z4/stack-chan/)
+- [Stack\-chan: the open communication robot for everyone \- YouTube](https://www.youtube.com/watch?v=fZb_mF08xV0)
+- [大人気！ｽﾀｯｸﾁｬﾝ開発者インタビュー（M5Stack コンテスト 2021入賞者） \- YouTube](https://www.youtube.com/watch?v=KmnA11paLnE)
 
 ## blogs
 
+- [Stack\-chan Is a Fun, Open, and Fully\-Customizable Companion Robot Platform \- Hackster\.io](https://www.hackster.io/news/stack-chan-is-a-fun-open-and-fully-customizable-companion-robot-platform-dddf8fa689e7)
 - [ｽﾀｯｸﾁｬﾝ製品化研修を始めます \| アールティ ヒューマノイドロボットブログ](https://rt-net.jp/humanoid/archives/4511)
 - [100均グッズｽﾀｯｸﾁｬﾝ くつした整理カップS \- 蛍石製作所](https://fluorite36.hatenablog.com/entry/2021/12/20/013813)
 - [DIYer ｽﾀｯｸﾁｬﾝを作ってみた （Core2 \+ Ver\. mongonta555 & robo8080）](http://twinklesmile.blog42.fc2.com/blog-entry-493.html)
