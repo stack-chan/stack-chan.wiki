@@ -3,6 +3,10 @@ A curated list of various Stack-chan projects. Suggestions are welcome :ok_woman
 - [Stack-chan(Protopedia, JP)](https://protopedia.net/prototype/2345)
 - [Stack-chan(Hackaday.io, EN)](https://hackaday.io/project/181344-stack-chan-javascript-driven-super-kawaii-robot)
 
+## community works
+
+- [ｽﾀｯｸﾁｬﾝの検索結果(Prototypes of Stack-chan) \| ProtoPedia](https://protopedia.net/keyword?word=%EF%BD%BD%EF%BE%80%EF%BD%AF%EF%BD%B8%EF%BE%81%EF%BD%AC%EF%BE%9D)
+
 ## kits
 
 - [Arpeggio Factory \- BOOTH](https://mongonta.booth.pm/)
