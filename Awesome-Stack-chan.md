@@ -20,7 +20,7 @@ A curated list of various Stack-chan projects. Suggestions are welcome :ok_woman
 
 ## talks/videos
 
-- [2022\.09\.23 メタルｽﾀｯｸﾁｬﾝを作ってみた \- Speaker Deck](https://speakerdeck.com/mongonta0716/2022-dot-09-dot-23-metarusutatukutiyanwozuo-tutemita)
+- [2022\.10\.23 メタル \#ｽﾀｯｸﾁｬﾝ を作ってみた。 \- Speaker Deck](https://speakerdeck.com/mongonta0716/2022-dot-10-dot-23-metaru-number-sutatukutiyan-wozuo-tutemita)
 - [フルダンボール\#ｽﾀｯｸﾁｬﾝ作ってみた \- Speaker Deck](https://speakerdeck.com/syumme01/hurudanboru-number-sutatukutiyanzuo-tutemita)
 - [ｽﾀｯｸﾁｬﾝとコミュニティ](https://docs.google.com/presentation/d/1zvlbGde4Umb9a-U-7SJaPKE6BNS2tuJmbGchRSh2dXQ/edit?usp=sharing)
 - [Stack\-chanで始めるROS音声対話ロボット \- Speaker Deck](https://speakerdeck.com/yoshipon/stack-chan-chat-system)
