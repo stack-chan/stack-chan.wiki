@@ -43,3 +43,4 @@ A curated list of various Stack-chan projects. Suggestions are welcome :ok_woman
 - [分解作業なしでｽﾀｯｸﾁｬﾝを作る。【ｽﾀｯｸﾁｬﾝ M5GoBottom版 組み立てキット】 \| M5Stack沼人の日記](https://raspberrypi.mongonta.com/how-to-build-easy-stackchan-m5gobottom/)
 - [ModdableのModでｽﾀｯｸﾁｬﾝの拡張機能を作る \- Kick Out the World](https://stc1988.hatenablog.jp/entry/2021/12/30/194410)
 - [手乗りロボット「ｽﾀｯｸﾁｬﾝ」を作ってみた \- Togetter](https://togetter.com/li/1759098)
+- [ｽﾀｯｸﾁｬﾝ 組み立てメモ](https://zenn.dev/shi78ge/articles/bcdbd7bef61e16)
