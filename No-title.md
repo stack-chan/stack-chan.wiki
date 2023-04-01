@@ -18,10 +18,10 @@ Subject: D-XXXXX1
 Procedure: Subject was exposed to SCP-XXXX for a duration of 5 minutes.
 Result: Subject exhibited an increased compulsion to create SCP-XXXX instances, eventually attempting to construct one using available materials in the testing chamber.
 
-Experiment XXXX-02:
+Experiment XXXX-0■:
 
-Subject: D-XXXXX2
-Procedure: Subject was exposed to SCP-XXXX for a duration of 10 minutes.
+Subject: D-XXXXX■
+Procedure: Subject was exposed to SCP-XXXX for a duration of ■ hours.
 Result: Subject's compulsion to create SCP-XXXX instances intensified, culminating in the use of their own ■■■ as materials to construct an SCP-XXXX replica.
 
 These experiments elucidated the range of SCP-XXXX's influence and the potential dangers it posed. With the implementation of the anti-meme countermeasure, the threat of SCP-XXXX has been neutralized, effectively preventing an NK-Class End-of-the-World Scenario.
