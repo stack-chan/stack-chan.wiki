@@ -25,3 +25,5 @@ Procedure: Subject was exposed to SCP-XXXX for a duration of 10 minutes.
 Result: Subject's compulsion to create SCP-XXXX instances intensified, culminating in the use of their own ■■■ as materials to construct an SCP-XXXX replica.
 
 These experiments elucidated the range of SCP-XXXX's influence and the potential dangers it posed. With the implementation of the anti-meme countermeasure, the threat of SCP-XXXX has been neutralized, effectively preventing an NK-Class End-of-the-World Scenario.
+
+Addendum: As of 202X-XX, the number of media featuring "ｽﾀｯｸﾁｬﾝ" on social media platforms continues to increase. However, the memetics department staff maintains that "There are no issues with the anti-meme. The increase in media is not due to the object's anomalous properties, but rather the inherent appeal of the robot itself. I'm actually considering building one myself."
