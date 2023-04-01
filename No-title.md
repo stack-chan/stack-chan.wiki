@@ -1,6 +1,6 @@
 Item #: SCP-XXXX
 
-Object Class: Neutralized
+Object Class: <s>Keter</s> Neutralized
 
 Special Containment Procedures: In response to the containment breach of SCP-XXXX, the Foundation has effectively mitigated the anomaly's manifestation by applying an anti-meme to all SCP-XXXX-related videos uploaded on social media platforms. As a result, SCP-XXXX has been reclassified as Neutralized.
 
